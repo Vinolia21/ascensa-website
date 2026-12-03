@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | Ascensa</title>
+  <meta name="description" content="Message Ascensa for a free quote. Phone, WhatsApp, email or the quote form.">
+  <meta name="theme-color" content="#DDE9F3">
+  <link rel="icon" type="image/png" href="images/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@200;300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap nav">
+      <a class="brand" href="index.html" aria-label="Ascensa home">
+        <img src="images/ascensa-wordmark.jpg" alt="Ascensa" width="170" height="56">
+      </a>
+      <input type="checkbox" id="nav-check" class="nav-check" aria-label="Open or close the menu">
+      <label for="nav-check" class="nav-toggle">Menu</label>
+      <nav id="site-nav" class="site-nav" aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="starter-pack.html">Starter pack</a>
+        <a href="contact.html" aria-current="page">Contact</a>
+        <a href="chatbot.html">AI Consultant</a>
+        <a class="btn btn-small" href="contact.html">Get a free quote</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="wrap">
+        <h1>Get a free quote</h1>
+        <p class="lead">Tell us what you need and we will get back to you.</p>
+      </div>
+    </section>
+
+    <!-- NEW: added the class "contact-page" so the touch-ups only affect this page -->
+    <section class="section contact contact-page">
+      <div class="wrap contact-grid">
+        <div>
+          <h2>Talk to us</h2>
+          <p class="section-lead">Prefer to speak to someone? Call or message us directly.</p>
+          <ul class="contact-list">
+            <li><span>Phone</span><a href="tel:+27660841117">+27 66 084 1117</a></li>
+            <li><span>WhatsApp</span><a id="wa-link" href="https://wa.me/27660841117">Message us on WhatsApp</a></li>
+            <li><span>Email</span><a href="mailto:info@ascensa.co.za">info@ascensa.co.za</a></li>
+          </ul>
+
+          <!-- NEW: social pages -->
+          <h3 class="social-title">See our work</h3>
+          <p class="social-note">Follow Ascensa Pty Ltd to see examples of our work and updates.</p>
+          <div class="social-links">
+            <!-- Replace each link with your real page link when you have it -->
+            <a class="btn btn-ghost" id="fb-link" href="https://www.facebook.com/profile.php?id=61596421171965" target="_blank" rel="noopener">Facebook</a>
+            <a class="btn btn-ghost" id="tt-link" href="https://www.tiktok.com/@ascensa.pty.ltd?_r=1&_t=ZS-9Bj0eubdsbY" rel="noopener">TikTok</a>
+          </div>
+        </div>
+
+        <form id="quote-form" class="form" novalidate>
+          <!-- NEW: form title -->
+          <h3 class="form-title">Send us a message</h3>
+
+          <!-- NEW: Web3Forms settings (the access key is paste-in, see below) -->
+          <input type="hidden" name="access_key" value="76aaee98-24e3-4bb9-b1e1-6f470e3c17b2">
+          <input type="hidden" name="subject" value="New quote request from the Ascensa website">
+          <input type="hidden" name="from_name" value="Ascensa website">
+          <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+          <!-- NEW: name and phone now sit side by side on wide screens -->
+          <div class="field-row">
+            <div class="field">
+              <label for="name">Your name</label>
+              <input id="name" name="name" type="text" autocomplete="name" required>
+            </div>
+            <div class="field">
+              <label for="phone">Phone or WhatsApp number</label>
+              <input id="phone" name="phone" type="tel" autocomplete="tel" required>
+            </div>
+          </div>
+
+          <!-- NEW: email address -->
+          <div class="field">
+            <label for="email">Email address</label>
+            <input id="email" name="email" type="email" autocomplete="email" required>
+          </div>
+
+          <div class="field">
+            <label for="service">What do you need?</label>
+            <select id="service" name="service">
+              <option>IT support</option>
+              <option>Websites and business setup</option>
+              <option>Brand and design</option>
+              <option>Social media marketing</option>
+              <option>New business starter pack</option>
+              <option>Not sure yet</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="message">Tell us a little about it</label>
+            <textarea id="message" name="message" rows="4"></textarea>
+          </div>
+          <p class="form-error" id="form-error" role="alert" hidden>Please add your name, a phone number and a valid email address so we can reply.</p>
+          <!-- NEW: where the "message sent" confirmation will show -->
+          <p class="form-status" id="form-status" role="status" hidden></p>
+          <div class="actions">
+            <button class="btn" type="submit">Send message</button>
+            <a class="btn btn-ghost" id="email-btn" href="mailto:info@ascensa.co.za">Send by email instead</a>
+          </div>
+          <!-- NEW: privacy line -->
+          <p class="form-note">We only use your details to reply to your request. Read our <a href="privacy.html">privacy notice</a>.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <img src="images/ascensa-wordmark.jpg" alt="Ascensa" width="170" height="56">
+      <p>Helping small businesses get online and grow.</p>
+      <nav class="footer-links" aria-label="Footer">
+        <a href="services.html">Services</a>
+        <a href="starter-pack.html">Starter pack</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="privacy.html">Privacy</a>
+      </nav>
+      <p class="small">&copy; <span id="year">2026</span> Ascensa Pty Ltd. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

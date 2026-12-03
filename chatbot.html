@@ -1,0 +1,155 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Virtual Consultant | Ascensa</title>
+  <meta name="description" content="Talk to the Ascensa Virtual Consultant about your business and IT service needs.">
+  <meta name="theme-color" content="#DDE9F3">
+  <link rel="icon" type="image/png" href="images/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@200;300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="chatbot.css">
+</head>
+
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap nav">
+      <a class="brand" href="index.html" aria-label="Ascensa home">
+        <img src="images/ascensa-wordmark.jpg" alt="Ascensa" width="170" height="56">
+      </a>
+
+      <input type="checkbox" id="nav-check" class="nav-check" aria-label="Open or close the menu">
+      <label for="nav-check" class="nav-toggle">Menu</label>
+
+      <nav id="site-nav" class="site-nav" aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="starter-pack.html">Starter pack</a>
+        <a href="contact.html">Contact</a>
+        <a class="btn btn-small" href="chatbot.html" aria-current="page">AI Consultant</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero consultant-hero">
+      <div class="wrap">
+        <p class="consultant-eyebrow">ASCENSA VIRTUAL CONSULTANT</p>
+        <h1>Let's understand what your business needs.</h1>
+        <p class="lead">
+          Answer a few guided questions and get help finding the right
+          Ascensa service for your project.
+        </p>
+      </div>
+    </section>
+
+    <section class="section consultant-section">
+      <div class="wrap consultant-layout">
+
+        <aside class="consultant-intro">
+          <span class="consultant-symbol">A</span>
+          <h2>Your consultation, made easier.</h2>
+          <p>
+            Our virtual consultant helps you explain your requirements,
+            understand our services and prepare an enquiry for our team.
+          </p>
+          <ul>
+            <li>Guided service questions</li>
+            <li>AI-assisted explanations</li>
+            <li>A summary you can review</li>
+            <li>Direct handover to Ascensa</li>
+          </ul>
+          <p class="consultant-small">
+            The consultant provides general information, not a final quote.
+            Final pricing and project approval are confirmed by Ascensa.
+          </p>
+        </aside>
+
+        <section class="chat-panel" aria-label="Ascensa consultation chat">
+          <div class="chat-topbar">
+            <div class="chat-avatar">A</div>
+            <div>
+              <strong>Ascensa Virtual Consultant</strong>
+              <span><i class="online-dot"></i> Consultation assistant</span>
+            </div>
+            <button type="button" id="restart-chat" class="restart-button">
+              Restart
+            </button>
+          </div>
+
+          <div id="chat-messages" class="chat-messages" aria-live="polite">
+            <div class="message assistant-message">
+              <div class="message-label">ASCENSA</div>
+              <p>Welcome! I'm the Ascensa Virtual Consultant. I can help you explore our available services and prepare your enquiry. What would you like help with?</p>
+            </div>
+          </div>
+
+          <div id="chat-options" class="chat-options">
+            <button type="button" class="service-option" data-service="Websites and business setup">
+              Websites &amp; Business Setup
+            </button>
+            <button type="button" class="service-option" data-service="IT support">
+              IT Support
+            </button>
+            <button type="button" class="service-option" data-service="Brand and design">
+              Brand &amp; Design
+            </button>
+            <button type="button" class="service-option" data-service="Social media marketing">
+              Social Media &amp; Marketing
+            </button>
+            <button type="button" class="service-option" data-service="New business starter pack">
+              New Business Starter Pack
+            </button>
+            <button type="button" class="service-option secondary-option" data-service="Not sure yet">
+              I'm not sure yet
+            </button>
+          </div>
+
+          <form id="chat-form" class="chat-input-area">
+            <label class="visually-hidden" for="chat-input">Your message</label>
+            <input
+              id="chat-input"
+              type="text"
+              maxlength="1000"
+              placeholder="Choose a service to begin..."
+              autocomplete="off"
+              disabled
+            >
+            <button id="chat-send" type="submit" disabled>Send</button>
+          </form>
+
+          <p class="chat-disclaimer">
+            Please don't share passwords, PINs, banking information or other
+            sensitive login details. Your consultation is not submitted until
+            you choose to share it.
+          </p>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <img src="images/ascensa-wordmark.jpg" alt="Ascensa" width="170" height="56">
+      <p>Helping small businesses get online and grow.</p>
+      <nav class="footer-links" aria-label="Footer">
+        <a href="services.html">Services</a>
+        <a href="starter-pack.html">Starter pack</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="privacy.html">Privacy</a>
+      </nav>
+      <p class="small">&copy; <span id="year">2026</span> Ascensa Pty Ltd. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+  <script src="chatbot.js"></script>
+</body>
+</html>

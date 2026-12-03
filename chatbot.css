@@ -1,0 +1,372 @@
+
+/* ==========================================
+   ASCENSA VIRTUAL CONSULTANT
+   Separate styles - does not replace styles.css
+========================================== */
+
+.consultant-hero {
+  padding-bottom: 55px;
+}
+
+.consultant-eyebrow {
+  color: #6486a3;
+  font-size: 0.76rem;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  margin-bottom: 14px;
+}
+
+.consultant-section {
+  padding-top: 35px;
+}
+
+.consultant-layout {
+  display: grid;
+  grid-template-columns: minmax(220px, 0.75fr) minmax(0, 1.4fr);
+  gap: 35px;
+  align-items: start;
+}
+
+.consultant-intro {
+  padding: 24px 8px;
+}
+
+.consultant-symbol,
+.chat-avatar {
+  display: grid;
+  place-items: center;
+  background: #303a43;
+  color: #e8f3fb;
+  font-weight: 500;
+  border: 1px solid #8eabc2;
+}
+
+.consultant-symbol {
+  width: 54px;
+  height: 54px;
+  border-radius: 15px;
+  font-size: 1.6rem;
+  margin-bottom: 22px;
+  box-shadow: 0 0 25px rgba(169, 212, 245, 0.25);
+}
+
+.consultant-intro h2 {
+  font-size: 1.65rem;
+  line-height: 1.2;
+  margin-bottom: 14px;
+}
+
+.consultant-intro p {
+  color: #66717b;
+  line-height: 1.7;
+}
+
+.consultant-intro ul {
+  padding-left: 19px;
+  line-height: 2;
+  color: #414b54;
+  margin: 22px 0;
+}
+
+.consultant-small {
+  border-left: 2px solid #a9d4f5;
+  padding-left: 13px;
+  font-size: 0.83rem;
+}
+
+.chat-panel {
+  background: #fff;
+  border: 1px solid #d9e1e7;
+  border-radius: 17px;
+  overflow: hidden;
+  box-shadow: 0 18px 50px rgba(40, 55, 68, 0.09);
+  min-width: 0;
+}
+
+.chat-topbar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 17px 20px;
+  background: #303a43;
+  color: #fff;
+}
+
+.chat-avatar {
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+  flex-shrink: 0;
+  font-size: 1.2rem;
+}
+
+.chat-topbar strong,
+.chat-topbar span {
+  display: block;
+}
+
+.chat-topbar strong {
+  font-size: 0.94rem;
+  font-weight: 500;
+}
+
+.chat-topbar span {
+  color: #c4d1dc;
+  font-size: 0.76rem;
+  margin-top: 4px;
+}
+
+.online-dot {
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #8ed2ad;
+  margin-right: 5px;
+}
+
+.restart-button {
+  margin-left: auto;
+  color: #e5edf3;
+  background: transparent;
+  border: 1px solid #75828d;
+  border-radius: 7px;
+  padding: 7px 10px;
+  cursor: pointer;
+  font: inherit;
+  font-size: 0.75rem;
+}
+
+.restart-button:hover {
+  background: #46535e;
+}
+
+.chat-messages {
+  height: 390px;
+  overflow-y: auto;
+  padding: 22px;
+  background: #f7f9fa;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.message {
+  max-width: 88%;
+  padding: 13px 15px;
+  border-radius: 12px;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+
+.message p {
+  margin: 0;
+  white-space: pre-wrap;
+}
+
+.assistant-message {
+  align-self: flex-start;
+  color: #35414a;
+  background: #fff;
+  border: 1px solid #e1e7eb;
+  border-top-left-radius: 3px;
+}
+
+.user-message {
+  align-self: flex-end;
+  color: #fff;
+  background: #465d70;
+  border-top-right-radius: 3px;
+}
+
+.message-label {
+  font-size: 0.64rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  margin-bottom: 6px;
+  opacity: 0.7;
+}
+
+.chat-options {
+  padding: 16px 20px 4px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+  background: #fff;
+}
+
+.service-option,
+.chat-action-button {
+  border: 1px solid #b8cbd9;
+  background: #f5f9fc;
+  color: #354b5d;
+  border-radius: 20px;
+  padding: 10px 13px;
+  font: inherit;
+  font-size: 0.82rem;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.service-option:hover,
+.chat-action-button:hover {
+  background: #e3eff8;
+  border-color: #789bb7;
+}
+
+.secondary-option {
+  background: #fff;
+  border-style: dashed;
+}
+
+.chat-input-area {
+  display: flex;
+  gap: 9px;
+  padding: 15px 20px;
+  background: #fff;
+}
+
+.chat-input-area input {
+  flex: 1;
+  min-width: 0;
+  border: 1px solid #d2dce3;
+  border-radius: 9px;
+  padding: 13px;
+  font: inherit;
+  outline: none;
+}
+
+.chat-input-area input:focus {
+  border-color: #789bb7;
+  box-shadow: 0 0 0 3px rgba(120, 155, 183, 0.13);
+}
+
+.chat-input-area button {
+  border: 0;
+  border-radius: 9px;
+  padding: 0 19px;
+  color: #fff;
+  background: #354b5d;
+  font: inherit;
+  cursor: pointer;
+}
+
+.chat-input-area button:disabled,
+.chat-input-area input:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.chat-disclaimer {
+  margin: 0;
+  padding: 0 20px 17px;
+  background: #fff;
+  color: #7b858d;
+  font-size: 0.72rem;
+  line-height: 1.5;
+}
+
+.chat-typing {
+  color: #71808b;
+  font-size: 0.82rem;
+  font-style: italic;
+}
+
+.chat-summary {
+  width: 100%;
+  border: 1px solid #d5e0e8;
+  background: #fff;
+  border-radius: 10px;
+  padding: 15px;
+  color: #35414a;
+  line-height: 1.65;
+  font-size: 0.88rem;
+}
+
+.chat-summary h3 {
+  margin-top: 0;
+  font-size: 1rem;
+}
+
+.chat-summary p {
+  margin: 5px 0;
+  white-space: pre-wrap;
+}
+
+.chat-summary-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 14px;
+}
+
+.chat-action-button.primary {
+  color: #fff;
+  background: #354b5d;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+@media (max-width: 760px) {
+  .consultant-layout {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .consultant-intro {
+    padding: 10px 0 18px;
+  }
+
+  .consultant-intro h2 {
+    font-size: 1.4rem;
+  }
+
+  .chat-messages {
+    height: 380px;
+    padding: 16px;
+  }
+
+  .chat-options {
+    padding-left: 14px;
+    padding-right: 14px;
+  }
+
+  .chat-input-area {
+    padding-left: 14px;
+    padding-right: 14px;
+  }
+
+  .chat-topbar {
+    padding: 14px;
+  }
+
+  .chat-topbar strong {
+    font-size: 0.82rem;
+  }
+}
+
+.consent-line {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  margin-top: 15px;
+  padding-top: 12px;
+  border-top: 1px solid #e1e7eb;
+  font-size: 0.8rem;
+  line-height: 1.5;
+}
+
+.consent-line input {
+  margin-top: 4px;
+  flex-shrink: 0;
+}
